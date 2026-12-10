@@ -93,6 +93,7 @@ namespace OpenRA.Mods.Common.Traits
 					cancelled.Add(new MatchProducedUnit(tick, item.Item));
 
 			(queued, scratch) = (scratch, queued);
+			StructureLabelLog.Tick(self);
 		}
 
 		void INotifyOtherProduction.UnitProducedByOther(Actor self, Actor producer, Actor produced, string productionType, TypeDictionary init)
